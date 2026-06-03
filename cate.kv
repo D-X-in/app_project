@@ -1,0 +1,222 @@
+#: import * mandel_layouts
+<Screen>:
+    name:'forum'
+    BoxLayout:
+        orientation: 'vertical'
+        padding: dp(0),dp(0)
+
+        Column:
+            canvas.before:
+                Color:
+                    rgba: 0.75, 0.75, 0.75, 0.05
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+
+            MDTopAppBar:
+                id: toolbar  
+                title: 'Topic Categoriese'
+                pos_hint: {"top": 1}
+                md_bg_color: 0.75, 0.75, 0.75, 1
+                elevation: 4
+                left_action_items: [['chevron-left', lambda x: app.go_back()]]
+
+            FloatLayout:
+                TextInput:
+                    id: txt_name
+                    hint_text: 'Search your favourite Categoriese'
+                    hint_text_color:0.6, 0.6, 0.6, 1
+                    multiline: False
+                    size_hint: (None, None)
+                    size: (800, 50)
+                    pos_hint: {'x': 0.017,'y':0.94}
+                    border: 2, 2, 2, 2 
+                    canvas.before:
+                        Color:
+                            rgba: 0.6, 0.6, 0.6, 1
+                        Line:
+                            width: 1.5 
+                            rectangle: self.x, self.y, self.width, self.height
+                ListItem:
+                    title: "Music"
+                    content: 'Welcome to this board for all music lovers!'
+                    pos_hint: {'center_x': 0.5, 'center_y':0.85} 
+                    Lead:
+                        background_color: 1,.8,.8,1
+                        MDIcon:
+                            icon: 'music'
+                    Tail:
+                        background_color:1,1,1,1
+                        AsyncImage:
+                            source: 'musiccxk.jpg'
+                            size_hint: None, None
+                            size:dp(80),dp(90)
+                
+                ListItem:
+                    title: "Sports"
+                    content: 'Welcome to this board for all sports fans!'
+                    pos_hint: {'center_x': 0.5, 'center_y':0.75} 
+                    Lead:
+                        background_color: .4,.14,.73,.6
+                        MDIcon:
+                            icon: 'soccer'
+                    Tail:
+                        background_color:1,1,1,1
+                        AsyncImage:
+                            source: 'sportscxk.jpg'
+                            size_hint: None, None
+                            size:dp(80),dp(60)
+                
+                ListItem:
+                    title: "Games"
+                    content: "Welcome to this board for all game lovers!"
+                    pos_hint: {'center_x': 0.5, 'center_y':0.65} 
+                    Lead:
+                        background_color: .6,0,.29,0.8
+                        MDIcon:
+                            icon: 'nintendo-game-boy'
+                    Tail:
+                        background_color:1,1,1,1
+                        AsyncImage:
+                            source: 'gamecxk.jpg'
+                            size_hint: None, None
+                            size:dp(80),dp(160)
+            
+                ListItem:
+                    title: "Food"
+                    content: 'Welcome food lovers to this board!'
+                    pos_hint: {'center_x': 0.5, 'center_y':0.55} 
+                    Lead:
+                        background_color: 1.0,1.0,0.6,1.0
+                        MDIcon:
+                            icon: 'food-drumstick'
+                    Tail:
+                        background_color:1,1,1,1
+                        AsyncImage:
+                            source: 'foodcxk.jpg'
+                            size_hint: None, None
+                            size:dp(80),dp(80)
+                
+                ListItem:
+                    title: "Technology"
+                    content: 'Welcome to this board for all tech enthusiasts!'
+                    pos_hint: {'center_x': 0.5, 'center_y':0.45} 
+                    Lead:
+                        background_color: .18,.98,.69,1.00
+                        MDIcon:
+                            icon: 'laptop'
+                    Tail:
+                        background_color:1,1,1,1
+                        AsyncImage:
+                            source: 'teccxk.jpg'
+                            size_hint: None, None
+                            size:dp(80),dp(80)
+
+                ListItem:
+                    title: "Drink"
+                    content: 'Welcome to this board for all drinkers!'
+                    pos_hint: {'center_x': 0.5, 'center_y':0.35} 
+                    Lead:
+                        background_color: .6,.18,0,1.0
+                        MDIcon:
+                            icon: 'coffee'
+                    Tail:
+                        background_color:1,1,1,1
+                        AsyncImage:
+                            source: 'drinkcxk.jpg'
+                            size_hint: None, None
+                            size:dp(80),dp(80)
+
+                ListItem:
+                    title: "Pet"
+                    content: 'Welcome to this board for all pet lovers!'
+                    pos_hint: {'center_x': 0.5, 'center_y':0.25} 
+                    Lead:
+                        background_color: 0,.60,1.0,1.0
+                        MDIcon:
+                            icon: 'dog'
+                    Tail:
+                        background_color:1,1,1,1
+                        AsyncImage:
+                            source: 'petcxk.jpg'
+                            size_hint: None, None
+                            size:dp(80),dp(80)
+                
+                ListItem:
+                    title: "Shopping"
+                    content: 'Welcome to this board for all shopping enthusiasts!'
+                    pos_hint: {'center_x': 0.5, 'center_y':0.15} 
+                    Lead:
+                        background_color: 1.0,.4,0,1.0
+                        MDIcon:
+                            icon: 'cart-plus'
+                    Tail:
+                        background_color:1,1,1,1
+                        AsyncImage:
+                            source: 'shopcxk.jpg'
+                            size_hint: None, None
+                            size:dp(80),dp(80)
+                
+                ListItem:
+                    title: "Movies"
+                    content: 'Welcome to this board for all movie lovers!'
+                    pos_hint: {'center_x': 0.5, 'center_y':0.05} 
+                    Lead:
+                        background_color: .95,.62,1.0,1.0
+                        MDIcon:
+                            icon: 'filmstrip'
+                    Tail:
+                        background_color:1,1,1,1
+                        AsyncImage:
+                            source: 'moviecxk.jpg'
+                            size_hint: None, None
+                            size:dp(80),dp(80)
+                    
+        Column:
+            size_hint: None, None
+            size: dp(500), dp(55)
+            halign: 'center'
+            background_color: 0.85, 0.85, 0.85, 1
+            valign: 'center'
+
+            FloatLayout:
+                MDFillRoundFlatIconButton:
+                    text: 'Home'
+                    icon: 'home-circle'
+                    pos: dp(10), dp(10)
+                    md_bg_color: 0.75, 0.75, 0.75, 0.8
+                    text_color: 0.00, 0.00, 0.00, 1.00
+                    icon_color: 0.00, 0.00, 0.00, 1.00
+                    on_press: root.save()
+
+                MDFillRoundFlatIconButton:
+                    text: 'Category'
+                    icon: 'shape-outline'
+                    pos: dp(145), dp(10)
+                    md_bg_color: 0.75, 0.75, 0.75, 0.8
+                    text_color: 0.00, 0.00, 0.00, 1.00
+                    icon_color: 0.00, 0.00, 0.00, 1.00
+                    on_press: root.save()
+
+                MDFillRoundFlatIconButton:
+                    text: 'Account'
+                    icon: 'account'
+                    pos: dp(295), dp(10)
+                    md_bg_color: 0.75, 0.75, 0.75, 0.8
+                    text_color: 0.00, 0.00, 0.00, 1.00
+                    icon_color: 0.00, 0.00, 0.00, 1.00
+                    on_press: root.save()
+
+<ListScreen>:
+    ScrollView:
+        Column:
+            id: container
+            adaptive_height: True
+            spacing: dp(1)
+            background_color: .7,.7,.7,1
+
+
+                
+
+                
+                
